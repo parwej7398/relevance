@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/static/css/main.e8b4506b.css",
+    "main.js": "/static/js/main.4b8bf2b2.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/carousel-2.jpg": "/static/media/carousel-2.76195d2d27880a1f1962.jpg",
+    "static/media/about.jpg": "/static/media/about.7f61dae65895cf090ed7.jpg",
+    "static/media/carousel-1.jpg": "/static/media/carousel-1.c95a859f107e32cee137.jpg",
+    "static/media/service-4.jpg": "/static/media/service-4.afd0827ae28f615cb9d3.jpg",
+    "static/media/service-1.jpg": "/static/media/service-1.4a68135a4755ab9c1d02.jpg",
+    "static/media/service-2.jpg": "/static/media/service-2.ee05d58ad5a2b62199e7.jpg",
+    "static/media/LOGO (1).jpg": "/static/media/LOGO (1).7be42576076977b4952c.jpg",
+    "static/media/team-1.jpg": "/static/media/team-1.c67db779ee2d19f871b3.jpg",
+    "static/media/service-3.jpg": "/static/media/service-3.2cb6b626a8f7764afac2.jpg",
+    "static/media/team-3.jpg": "/static/media/team-3.881b6b1fc66ee411ff10.jpg",
+    "static/media/team-2.jpg": "/static/media/team-2.afd14ccbb90e7022b9df.jpg",
+    "index.html": "/index.html",
+    "main.e8b4506b.css.map": "/static/css/main.e8b4506b.css.map",
+    "main.4b8bf2b2.js.map": "/static/js/main.4b8bf2b2.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e8b4506b.css",
+    "static/js/main.4b8bf2b2.js"
+  ]
+}
